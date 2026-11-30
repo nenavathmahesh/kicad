@@ -1,0 +1,11 @@
+import pandas as pd,numpy as np ,matplotlib.pyplot as plt
+dft=pd.read_csv(r'C:\Users\mahes\OneDrive\Documents\ki cad\vdd_9',sep='\t')
+print(dft.columns)
+plt.figure(2,figsize=(10,6))
+plt.plot(dft['vin'],dft['V(vout)'],linewidth=0.5,label=f'$V_{{out}}$ FOR $V_{{DD}}$=9V')
+plt.title('VOLTAGE TRANSFER CHARACTERISTICS FOR VDD=9V ',fontsize=14,fontweight='bold',pad=15)
+plt.xlabel('$V_{{in}}$',fontsize=12,labelpad=10)
+plt.ylabel('$V_{{out}}$',fontsize=12,labelpad=10)
+plt.grid(True,linestyle='--',alpha=0.6)
+plt.tight_layout()
+plt.savefig('vtc_9V.png',dpi=300)
